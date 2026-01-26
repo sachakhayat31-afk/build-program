@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build - Programme Complet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0015">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+
+    <!-- Navigation sticky mobile -->
+    <nav class="mobile-nav" id="mobileNav">
+        <div class="nav-container">
+            <span class="nav-logo">BUILD</span>
+            <div class="nav-links">
+                <a href="#intro">Intro</a>
+                <a href="#push">Push</a>
+                <a href="#pull">Pull</a>
+                <a href="#legs">Legs</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <button class="nav-menu-btn" id="navMenuBtn">☰</button>
+        </div>
+        <div class="nav-dropdown" id="navDropdown">
+            <a href="#intro">📖 Introduction</a>
+            <a href="#utiliser">🎯 Comment utiliser</a>
+            <a href="#rir">💪 Comprendre le RIR</a>
+            <a href="#organisation">📅 Organisation</a>
+            <a href="#push">💪 PUSH</a>
+            <a href="#pull">🎯 PULL</a>
+            <a href="#legs">🦵 LEGS</a>
+            <a href="#progression">📈 Progression</a>
+            <a href="#faq">❓ FAQ</a>
+        </div>
+    </nav>
+
+    <!-- Install PWA banner -->
+    <div class="install-banner" id="installBanner" style="display: none;">
+        <p>📱 Installe Build sur ton téléphone</p>
+        <button id="installBtn">Installer</button>
+        <button id="dismissBtn">✕</button>
+    </div>
+
+    <main class="content">
+
+        <!-- PAGE 1: INTRODUCTION -->
+        <section class="page" id="intro">
+            <h1>📖 Introduction</h1>
+
+            <div class="intro-hero">
+                <h2>Bienvenue dans BUILD !</h2>
+                <p class="subtitle-large">Tu es ici parce qu'on arrête pas de te vanter les mérites de la musculation, donc tu t'es inscrit mais tu ne sais pas quoi y faire. Pas de perte de temps, pas d'exercices inefficaces, juste de la science appliquée.</p>
+            </div>
+
+            <div class="section section-pink">
+                <h3>Ce programme est basé sur :</h3>
+                <ul class="simple-list">
+                    <li>Les exercices les plus efficaces pour l'hypertrophie</li>
+                    <li>Une programmation intelligente Push/Pull/Legs (PPL)</li>
+                    <li>Une progression structurée sur 8 semaines</li>
+                    <li>Le concept de RIR pour optimiser chaque série</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <p><strong>Que tu sois débutant ou novice, BUILD va te donner une structure claire et des résultats concrets.</strong></p>
+            </div>
+        </section>
+
+        <!-- PAGE 2: COMMENT UTILISER BUILD -->
+        <section class="page" id="utiliser">
+            <h1>🎯 Comment utiliser BUILD</h1>
+
+            <div class="section">
+                <h2>Principes de base</h2>
+
+                <div class="principle">
+                    <span class="badge badge-cyan">Fréquence</span>
+                    <p><strong>3 séances par semaine</strong></p>
+                    <p>Chaque muscle travaillé 1 fois par semaine minimum</p>
+                </div>
+
+                <div class="principle">
+                    <span class="badge badge-pink">Ordre des séances</span>
+                    <p><strong>PUSH → Repos → PULL → Repos → LEGS</strong></p>
+                </div>
+
+                <div class="principle">
+                    <span class="badge badge-cyan">Respect du programme</span>
+                    <ul class="simple-list">
+                        <li>Suis l'ordre des exercices</li>
+                        <li>Respecte les séries et répétitions</li>
+                        <li>Applique le RIR correctement</li>
+                    </ul>
+                </div>
+
+                <div class="principle">
+                    <span class="badge badge-pink">Vidéos explicatives</span>
+                    <ul class="simple-list">
+                        <li>Chaque exercice a sa vidéo dédiée</li>
+                        <li>Regarde-la AVANT de commencer l'exercice</li>
+                        <li>Focus sur la technique avant la charge</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: RIR -->
+        <section class="page" id="rir">
+            <h1>💪 Comprendre le RIR</h1>
+
+            <div class="section">
+                <h2>RIR = Reps In Reserve (répétitions en réserve)</h2>
+                <p class="large-text">C'est le nombre de répétitions que tu pourrais encore faire avant l'échec musculaire.</p>
+            </div>
+
+            <div class="rir-box">
+                <h3>Exemples concrets :</h3>
+
+                <div class="rir-item">
+                    <strong>RIR 2</strong> = Tu pourrais faire 2 reps de plus<br>
+                    → Intensité modérée, parfait pour les premières séries
+                </div>
+
+                <div class="rir-item">
+                    <strong>RIR 1</strong> = Tu pourrais faire 1 rep de plus<br>
+                    → Intensité élevée, la plupart de tes séries
+                </div>
+
+                <div class="rir-item">
+                    <strong>RIR 0</strong> = Tu ne peux plus faire de rep propre<br>
+                    → Échec musculaire, à utiliser rarement et intelligemment
+                </div>
+            </div>
+
+            <div class="section section-pink">
+                <h3>Pourquoi utiliser le RIR ?</h3>
+                <ul class="simple-list">
+                    <li>Plus précis que "donner tout"</li>
+                    <li>Évite le surentraînement</li>
+                    <li>Optimise la progression</li>
+                    <li>Préserve l'énergie pour les séries suivantes</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PAGE 4: ORGANISATION -->
+        <section class="page" id="organisation">
+            <h1>📅 Organisation de la semaine</h1>
+
+            <div class="section">
+                <h3>Exemple de planning 3 jours/semaine</h3>
+                <span class="badge badge-cyan">Débutant</span>
+                <table>
+                    <tr><td><strong>Jour 1</strong></td><td>PUSH</td></tr>
+                    <tr><td><strong>Jour 2</strong></td><td>Repos</td></tr>
+                    <tr><td><strong>Jour 3</strong></td><td>PULL</td></tr>
+                    <tr><td><strong>Jour 4</strong></td><td>Repos</td></tr>
+                    <tr><td><strong>Jour 5</strong></td><td>LEGS</td></tr>
+                </table>
+            </div>
+
+            <div class="info-box">
+                <h4>Conseils :</h4>
+                <ul class="simple-list">
+                    <li>Prends au moins 1 jour de repos complet par semaine</li>
+                    <li>Écoute ton corps (fatigue, courbatures)</li>
+                    <li>La récupération fait partie du programme et de la prise de muscle</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PAGE 5: PUSH -->
+        <section class="page" id="push">
+            <h1>💪 PUSH</h1>
+
+            <div class="warmup">
+                <h3>ÉCHAUFFEMENT</h3>
+
+                <div class="warmup-step">
+                    <h4>Étape 1 - Articulaire</h4>
+                    <ul>
+                        <li>Cercles bras avant/arrière : 10 reps</li>
+                        <li>Rotation coudes/poignets : 10 reps</li>
+                    </ul>
+                </div>
+
+                <div class="warmup-step">
+                    <h4>Étape 2 - Musculaire</h4>
+                    <ul>
+                        <li>Rotation externe : 15 reps</li>
+                        <li>Développé militaire élastique : 15 reps</li>
+                        <li>Extension triceps élastique : 15 reps</li>
+                    </ul>
+                </div>
+
+                <div class="warmup-step">
+                    <h4>Étape 3 - Cardio 5 min</h4>
+                </div>
+
+                <div class="warmup-video">
+                    <a href="https://youtube.com/WARMUP_PUSH" class="video-link" target="_blank">📹 Voir l'échauffement PUSH</a>
+                </div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>1️⃣ Dips</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 8-10 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 8-10 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 8-10 reps – 1 RIR</div>
+                        <div class="serie-item">Série 4 : 8-12 reps – 1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/DIPS" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>2️⃣ Développé militaire haltères</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 10 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 8-10 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 8-10 reps – 1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/DEV_MILITAIRE" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>3️⃣ Écarté câble assis</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 15 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 12-15 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 12-15 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/ECARTE_CABLE" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>4️⃣ Élévations latérales poulie</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 15 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 15 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 12-15 reps – 1 RIR</div>
+                        <div class="serie-item">Série 4 : 12-15 reps – 0 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/ELEVATIONS_LAT" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>5️⃣ Magic Triceps</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 15 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 12 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 10-12 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/MAGIC_TRICEPS" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="info-box">
+                <strong>Temps de repos :</strong> 2-3 min exercices principaux, 1-2 min isolation
+            </div>
+        </section>
+
+        <!-- PAGE 6: PULL -->
+        <section class="page" id="pull">
+            <h1>🎯 PULL</h1>
+
+            <div class="warmup">
+                <h3>ÉCHAUFFEMENT</h3>
+
+                <div class="warmup-step">
+                    <h4>Étape 1 - Articulaire</h4>
+                    <ul>
+                        <li>Cercles bras avant/arrière : 10 reps</li>
+                        <li>Rotation coudes/poignets : 10 reps</li>
+                    </ul>
+                </div>
+
+                <div class="warmup-step">
+                    <h4>Étape 2 - Musculaire</h4>
+                    <ul>
+                        <li>Rotation externe : 15 reps</li>
+                        <li>Tirage diagonal élastique : 15 reps</li>
+                        <li>Rowing élastique : 15 reps</li>
+                        <li>Curl biceps élastique : 15 reps</li>
+                    </ul>
+                </div>
+
+                <div class="warmup-step">
+                    <h4>Étape 3 - Cardio 5 min</h4>
+                </div>
+
+                <div class="warmup-video">
+                    <a href="https://youtube.com/WARMUP_PULL" class="video-link" target="_blank">📹 Voir l'échauffement PULL</a>
+                </div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>1️⃣ Tractions</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 6-10 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 6-10 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 6-10 reps – 1 RIR</div>
+                        <div class="serie-item">Série 4 : 6-10 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/TRACTIONS" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>2️⃣ Tirage horizontal supination</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 10-12 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 10-12 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 10-12 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/TIRAGE_HORIZONTAL" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>3️⃣ Face Pull</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 12 reps – 3 RIR</div>
+                        <div class="serie-item">Série 2 : 12 reps – 1-2 RIR</div>
+                        <div class="serie-item">Série 3 : 12 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/FACE_PULL" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>4️⃣ Bayesian Curl</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 15 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 12-15 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 12-15 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/BAYESIAN_CURL" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>5️⃣ Curl marteau</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 12-15 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 10-12 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 10-12 reps – 0 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/CURL_MARTEAU" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="info-box">
+                <strong>Temps de repos :</strong> 2-3 min exercices principaux, 1-2 min isolation
+            </div>
+        </section>
+
+        <!-- PAGE 7: LEGS -->
+        <section class="page" id="legs">
+            <h1>🦵 LEGS</h1>
+
+            <div class="warmup">
+                <h3>ÉCHAUFFEMENT</h3>
+
+                <div class="warmup-step">
+                    <h4>Étape 1 - Articulaire</h4>
+                    <ul>
+                        <li>Cercles hanches : 10 reps</li>
+                        <li>Ouverture hanche : 15 reps</li>
+                        <li>Cercles genoux/chevilles : 10 reps</li>
+                    </ul>
+                </div>
+
+                <div class="warmup-step">
+                    <h4>Étape 2 - Musculaire</h4>
+                    <ul>
+                        <li>Chaise : 45 sec</li>
+                        <li>Squat PDC : 15 reps</li>
+                        <li>Hip thrust sol : 15 reps</li>
+                        <li>Extension cheville : 15 reps</li>
+                    </ul>
+                </div>
+
+                <div class="warmup-step">
+                    <h4>Étape 3 - Cardio 5 min</h4>
+                </div>
+
+                <div class="warmup-video">
+                    <a href="https://youtube.com/WARMUP_LEGS" class="video-link" target="_blank">📹 Voir l'échauffement LEGS</a>
+                </div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>1️⃣ Presse à cuisses</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 12 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 10-12 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 10-12 reps – 1 RIR</div>
+                        <div class="serie-item">Série 4 : 10-12 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/PRESSE_CUISSES" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>2️⃣ Bulgarian Split Squat</h4>
+                    <span class="badge badge-pink">3 séries / jambe</span>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 10 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 8-10 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 8-10 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/BULGARIAN" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>3️⃣ Leg curl assis</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 15 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 12-15 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 12-15 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/LEG_CURL" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>4️⃣ Hip Thrust machine</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 12 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 10-12 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 10-12 reps – 0-1 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/HIP_THRUST" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-info">
+                    <h4>5️⃣ Mollets debout</h4>
+                    <div class="series">
+                        <div class="serie-item">Série 1 : 15-20 reps – 2 RIR</div>
+                        <div class="serie-item">Série 2 : 15-20 reps – 1 RIR</div>
+                        <div class="serie-item">Série 3 : 12-15 reps – 1 RIR</div>
+                        <div class="serie-item">Série 4 : 12-15 reps – 0 RIR</div>
+                    </div>
+                </div>
+                <a href="https://youtube.com/MOLLETS" class="video-link" target="_blank">Voir la vidéo</a>
+            </div>
+
+            <div class="info-box">
+                <strong>Temps de repos :</strong> 2-3 min exercices principaux, 1-2 min isolation
+            </div>
+        </section>
+
+        <!-- PAGE 8: PROGRESSION -->
+        <section class="page" id="progression">
+            <h1>📈 Progression 8 semaines</h1>
+
+            <div class="section">
+                <h2>Surcharge progressive</h2>
+                <p>Pour prendre du muscle, augmente progressivement le stress sur tes muscles.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Semaines 1-2 : Apprentissage</h3>
+                    <ul class="simple-list">
+                        <li>Focus technique</li>
+                        <li>Apprends les mouvements</li>
+                        <li>Trouve tes charges</li>
+                        <li>Respecte les RIR</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Semaines 3-4 : Consolidation</h3>
+                    <ul class="simple-list">
+                        <li>Augmente 2,5-5kg si possible</li>
+                        <li>Maintiens la technique</li>
+                        <li>Pousse plus sur dernières séries</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Semaines 5-6 : Intensification</h3>
+                    <ul class="simple-list">
+                        <li>Continue d'augmenter charges</li>
+                        <li>Réduis RIR sur certaines séries</li>
+                        <li>Ton corps s'adapte, pousse-le</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Semaines 7-8 : Pic</h3>
+                    <ul class="simple-list">
+                        <li>Charges maximales</li>
+                        <li>Technique irréprochable</li>
+                        <li>Mesure tes progrès</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section section-pink">
+                <h3>Après 8 semaines :</h3>
+                <ul class="simple-list">
+                    <li>Deload 1 semaine (-40% charges)</li>
+                    <li>Recommence avec charges plus élevées</li>
+                    <li>Ou passe à 4 séances/semaine</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>Comment progresser :</h3>
+                <ul class="simple-list">
+                    <li>Note tes charges dans un carnet</li>
+                    <li>Chaque semaine : +2,5-5kg ou +1-2 reps</li>
+                    <li>Si stagne 2 semaines : change variable</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PAGE 9: FAQ -->
+        <section class="page" id="faq">
+            <h1>❓ FAQ</h1>
+
+            <div class="faq-item">
+                <strong>Puis-je changer l'ordre des exercices ?</strong>
+                <p>Non, l'ordre est optimisé. Exercices composés en premier quand tu as le plus d'énergie.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Et si je rate une séance ?</strong>
+                <p>Reprends où tu en étais. Si 3 jours ratés, reprends à la séance suivante.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Combien de temps dure une séance ?</strong>
+                <p>45-75 minutes selon niveau et temps de repos.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Pas le matériel ?</strong>
+                <p>Regarde la vidéo, alternatives proposées.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Dois-je m'échauffer ?</strong>
+                <p>OUI ! Échauffements + 1-2 séries légères du 1er exercice.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Et les abdos ?</strong>
+                <p>10-15 min fin de séance si tu veux.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Combien de calories ?</strong>
+                <p>Surplus 200-300 kcal pour prise de muscle.</p>
+            </div>
+
+            <div class="faq-item">
+                <strong>Je ne progresse plus ?</strong>
+                <ul class="simple-list">
+                    <li>Tu ne manges pas assez</li>
+                    <li>Tu ne dors pas assez</li>
+                    <li>Tu ne respectes pas le RIR</li>
+                    <li>Tu dois deload</li>
+                </ul>
+            </div>
+
+            <h2>⚠ Disclaimer</h2>
+
+            <div class="warning">
+                <h3>Avertissement</h3>
+                <p>Programme pour personnes en bonne santé :</p>
+
+                <div class="warning-item">Consulte un médecin si problèmes de santé/blessures</div>
+                <div class="warning-item">Respecte ton corps : arrête si douleur articulaire</div>
+                <div class="warning-item">Technique avant tout : mauvaise exécution = blessures</div>
+                <div class="warning-item">Récupération : muscle se construit au repos (7-9h)</div>
+                <div class="warning-item">Patience : 8-12 semaines pour vrais changements</div>
+            </div>
+
+            <div class="section">
+                <h3>Responsabilité</h3>
+                <ul class="simple-list">
+                    <li>Tu es responsable de ta sécurité</li>
+                    <li>Tu assumes les risques sportifs</li>
+                    <li>Je ne suis pas responsable des blessures</li>
+                    <li>Guide scientifique, pas avis médical</li>
+                </ul>
+            </div>
+
+            <div class="end-cta">
+                <span>GO BUILD ! 💪🔥</span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+# 📹 LISTE DES VIDÉOS YOUTUBE À FOURNIR
+# ========================================
+#
+# Instructions pour le client :
+# 1. Tourne les 18 vidéos ci-dessous
+# 2. Upload sur YouTube (publique ou non-listée)
+# 3. Copie l'URL de chaque vidéo après le "="
+# 4. Envoie ce fichier complété
+#
+# Format des URLs : https://youtu.be/XXXXX ou https://youtube.com/watch?v=XXXXX
+#
+
+# PUSH (6 vidéos)
+1. Échauffement PUSH =
+2. Dips =
+3. Développé militaire haltères =
+4. Écarté câble assis =
+5. Élévations latérales poulie =
+6. Magic Triceps =
+
+# PULL (6 vidéos)
+7. Échauffement PULL =
+8. Tractions =
+9. Tirage horizontal supination =
+10. Face Pull =
+11. Bayesian Curl =
+12. Curl marteau =
+
+# LEGS (6 vidéos)
+13. Échauffement LEGS =
+14. Presse à cuisses =
+15. Bulgarian Split Squat =
+16. Leg curl assis =
+17. Hip Thrust machine =
+18. Mollets debout =
+
+# ========================================
+# TOTAL : 18 vidéos
+# ========================================
+#
+# Conseils pour les vidéos :
+# - Durée : 30 secondes à 2 minutes max
+# - Montre l'exercice correctement exécuté
+# - Explique les points clés en voix off (optionnel)
+# - Zoom sur la position et le mouvement
+# - Évite la musique avec copyright
+# - Quality : 1080p minimum
+#
+# Une fois complété, envoie ce fichier !
