@@ -107,12 +107,79 @@
         }
     }
 
+    // Exercise Timers
+    const timers = {};
+
+    function initExerciseTimers() {
+        const timerContainers = document.querySelectorAll('.timer-container');
+
+        timerContainers.forEach(function(container, index) {
+            const timerKey = 'timer-' + index;
+            container.setAttribute('data-timer-key', timerKey);
+
+            const button = container.querySelector('.btn-timer');
+            const resetButton = container.querySelector('.btn-reset');
+            const display = container.querySelector('.timer-display');
+
+            if (button && display) {
+                button.addEventListener('click', function() {
+                    if (timers[timerKey] && timers[timerKey].running) {
+                        // Arrêter le chrono
+                        clearInterval(timers[timerKey].interval);
+                        timers[timerKey].running = false;
+                        button.textContent = 'Démarrer';
+                        button.classList.remove('running');
+                    } else {
+                        // Démarrer le chrono
+                        if (!timers[timerKey]) {
+                            timers[timerKey] = { seconds: 0, running: false };
+                        }
+
+                        timers[timerKey].running = true;
+                        button.textContent = 'Arrêter';
+                        button.classList.add('running');
+
+                        timers[timerKey].interval = setInterval(function() {
+                            timers[timerKey].seconds++;
+                            const minutes = Math.floor(timers[timerKey].seconds / 60);
+                            const seconds = timers[timerKey].seconds % 60;
+                            display.textContent =
+                                (minutes < 10 ? '0' : '') + minutes + ':' +
+                                (seconds < 10 ? '0' : '') + seconds;
+                        }, 1000);
+                    }
+                });
+            }
+
+            if (resetButton) {
+                resetButton.addEventListener('click', function() {
+                    // Arrêter le chrono s'il est en cours
+                    if (timers[timerKey] && timers[timerKey].running) {
+                        clearInterval(timers[timerKey].interval);
+                        button.textContent = 'Démarrer';
+                        button.classList.remove('running');
+                    }
+
+                    // Reset le timer
+                    if (timers[timerKey]) {
+                        timers[timerKey].seconds = 0;
+                        timers[timerKey].running = false;
+                    }
+
+                    // Reset l'affichage
+                    display.textContent = '00:00';
+                });
+            }
+        });
+    }
+
     // Init
     document.addEventListener('DOMContentLoaded', function() {
         if (checkAuth()) {
             initNavigation();
             initPWAInstall();
             initServiceWorker();
+            initExerciseTimers();
         }
     });
 })();

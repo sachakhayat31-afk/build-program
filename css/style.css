@@ -259,6 +259,26 @@ p {
     color: rgba(255, 255, 255, 0.9);
 }
 
+.intro-video {
+    position: relative;
+    padding-bottom: 56.25%; /* Ratio 16:9 */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.intro-video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+}
+
 /* Sections */
 .section {
     background: rgba(0, 217, 255, 0.05);
@@ -601,6 +621,85 @@ tr:hover {
     background-clip: text;
 }
 
+/* Timer Container */
+.timer-container {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(0, 217, 255, 0.1);
+    border: 2px solid rgba(0, 217, 255, 0.3);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.timer-display {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #00D9FF 0%, #FF006E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.timer-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-timer {
+    background: rgba(0, 217, 255, 0.2);
+    border: 2px solid #00D9FF;
+    color: #00D9FF;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-timer:hover {
+    background: rgba(0, 217, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-timer.running {
+    background: rgba(255, 0, 110, 0.2);
+    border-color: #FF006E;
+    color: #FF006E;
+}
+
+.btn-timer.running:hover {
+    background: rgba(255, 0, 110, 0.3);
+}
+
+.btn-reset {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-reset:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: white;
+    transform: translateY(-2px);
+}
+
 /* Responsive */
 @media screen and (max-width: 480px) {
     .page {
@@ -617,5 +716,9 @@ tr:hover {
 
     .intro-hero h2 {
         font-size: 24px;
+    }
+
+    .timer-display {
+        font-size: 36px;
     }
 }
