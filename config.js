@@ -10,7 +10,7 @@
 const CONFIG = {
 
     // ⬇️ CHANGE LE MOT DE PASSE ICI ⬇️
-    PASSWORD: "build2025",
+    PASSWORD: "kratosvirtus@",
 
     // Durée de connexion (en jours) avant de redemander le mot de passe
     SESSION_DAYS: 7,
